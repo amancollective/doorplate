@@ -14,6 +14,11 @@
   <a href="docs/settings.md">All settings</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/amancollective/doorplate/actions/workflows/test.yml"><img src="https://github.com/amancollective/doorplate/actions/workflows/test.yml/badge.svg" alt="Tests"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-FF9B71" alt="MIT licence"></a>
+</p>
+
 ![Four Doorplate pages, one in each theme: Coral, Plum, Sage and Iris](docs/themes.png)
 
 ## What it does
