@@ -5,7 +5,7 @@ import { resolveTheme } from './themes.js';
 import { ICONS, ICON_LABELS, iconFor } from './icons.js';
 
 export const VERSION = '1.0.0';
-export const PROJECT_URL = 'https://github.com/amanwithai/doorplate';
+export const PROJECT_URL = 'https://github.com/amancollective/doorplate';
 
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export function escapeHtml(value) {

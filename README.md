@@ -8,8 +8,8 @@
 <p align="center"><b>A free link-in-bio page you own.</b><br>No account, no monthly fee, no tracking. One settings file, one fast page, free hosting.</p>
 
 <p align="center">
-  <a href="https://amanwithai.github.io/doorplate/editor/"><b>Open the editor</b></a> ·
-  <a href="https://amanwithai.github.io/doorplate/">See a live example</a> ·
+  <a href="https://amancollective.github.io/doorplate/editor/"><b>Open the editor</b></a> ·
+  <a href="https://amancollective.github.io/doorplate/">See a live example</a> ·
   <a href="#make-your-page">Make your page</a> ·
   <a href="docs/settings.md">All settings</a>
 </p>
@@ -36,7 +36,7 @@ Pick the way that suits you. Each takes about ten minutes.
 
 Best if you just want a page online today.
 
-1. Open the **[Doorplate editor](https://amanwithai.github.io/doorplate/editor/)**.
+1. Open the **[Doorplate editor](https://amancollective.github.io/doorplate/editor/)**.
 2. Change the name, the line about you, the photo and the theme. Add, remove or reorder the blocks.
 3. Press **Download my page**. You get one file, `index.html`, with everything packed inside it.
 4. Put it online for free. Either:
@@ -62,7 +62,7 @@ To use your own pictures, upload them to the `images` folder and write their nam
 
 ### Option 3: Netlify, in one click
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/amanwithai/doorplate)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/amancollective/doorplate)
 
 Netlify copies this project into your GitHub account and publishes it. Then edit `doorplate.json` in your copy as in Option 2, and Netlify republishes each time you save.
 
@@ -71,7 +71,7 @@ Netlify copies this project into your GitHub account and publishes it. Then edit
 You need [Node.js](https://nodejs.org) 20 or newer. Nothing else gets installed.
 
 ```bash
-git clone https://github.com/amanwithai/doorplate.git my-page
+git clone https://github.com/amancollective/doorplate.git my-page
 cd my-page
 npm run dev
 ```

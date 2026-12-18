@@ -5,9 +5,9 @@
   "type": "module",
   "license": "MIT",
   "author": "Aman Dudeja (https://amandudeja.com)",
-  "homepage": "https://github.com/amanwithai/doorplate",
-  "repository": { "type": "git", "url": "https://github.com/amanwithai/doorplate.git" },
-  "bugs": { "url": "https://github.com/amanwithai/doorplate/issues" },
+  "homepage": "https://github.com/amancollective/doorplate",
+  "repository": { "type": "git", "url": "https://github.com/amancollective/doorplate.git" },
+  "bugs": { "url": "https://github.com/amancollective/doorplate/issues" },
   "keywords": ["link-in-bio", "linktree-alternative", "static-site", "creator", "github-pages"],
   "engines": { "node": ">=20" },
   "scripts": {
