@@ -1,0 +1,49 @@
+{
+  "name": "Juno Park",
+  "tagline": "Small-batch ceramics from Portland",
+  "avatar": "",
+  "theme": "coral",
+
+  "socials": [
+    "https://instagram.com/example",
+    "https://youtube.com/@example",
+    "hello@example.com"
+  ],
+
+  "blocks": [
+    {
+      "type": "featured",
+      "label": "New drop",
+      "title": "Speckled mug set",
+      "note": "Two mugs, glazed by hand. Ships in a week.",
+      "price": "$48",
+      "image": "images/mug-set.svg",
+      "button": "Buy",
+      "url": "https://example.com/mug-set"
+    },
+    {
+      "type": "products",
+      "title": "Shop",
+      "items": [
+        { "title": "Glaze guide (PDF)", "price": "$12", "image": "images/glaze-guide.svg", "url": "https://example.com/glaze-guide" },
+        { "title": "Wheel class", "note": "Saturdays, 10 am", "image": "images/wheel-class.svg", "url": "https://example.com/book" }
+      ]
+    },
+    {
+      "type": "links",
+      "items": [
+        { "title": "My website", "url": "https://example.com" },
+        { "title": "Wholesale enquiries", "note": "For shops and cafes", "url": "mailto:hello@example.com" }
+      ]
+    }
+  ],
+
+  "site": {
+    "title": "Juno Park · Ceramics",
+    "description": "Small-batch ceramics, classes and glaze guides.",
+    "url": ""
+  },
+
+  "credit": true,
+  "editor": true
+}

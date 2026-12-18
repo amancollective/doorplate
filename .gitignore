@@ -1,0 +1,17 @@
+# Build output (made by `node build.mjs`)
+dist/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local secrets, just in case
+.env
+.env.*

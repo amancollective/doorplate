@@ -1,0 +1,34 @@
+name: Something's broken
+description: Your page or the editor isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - The editor in my browser
+        - Building with GitHub Pages
+        - Building with Netlify
+        - Building on my own computer
+        - The published page
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Your settings
+      description: Paste your doorplate.json if it helps. Remove anything private first.
+      render: json
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: e.g. Safari on iPhone, Chrome on Windows

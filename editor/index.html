@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Doorplate editor</title>
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../" aria-label="Open the page"><img src="logo.svg" alt="Doorplate" height="26"></a>
+  <p class="hint">Edit on the left. Your page updates on the right. Nothing leaves this browser until you download it.</p>
+  <div class="actions">
+    <button type="button" class="ghost" id="reset">Start over</button>
+    <button type="button" class="ghost" id="open">Open settings file</button>
+    <button type="button" class="ghost" id="dl-json">Download settings</button>
+    <button type="button" class="primary" id="dl-html">Download my page</button>
+    <input type="file" id="open-file" accept=".json,application/json" hidden>
+  </div>
+</header>
+<main class="layout">
+  <form class="panel" id="form" autocomplete="off" novalidate></form>
+  <aside class="preview">
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="phone"><iframe id="frame" title="Preview of your page"></iframe></div>
+  </aside>
+</main>
+<script type="module" src="editor.js"></script>
+</body>
+</html>
